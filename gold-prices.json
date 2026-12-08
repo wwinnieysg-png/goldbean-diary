@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-07T15:47:25.129337+08:00",
+  "checkedAt": "2026-12-08T11:09:27.159265+08:00",
   "rows": [
     {
       "shop": "金球珠寶",
       "url": "https://www.kamkau.com/trad/home",
       "kind": "999_reference",
       "label": "9999/999金(克)",
-      "buy": 920.9,
-      "quotedAt": "2026-12-07T09:47:00+08:00"
+      "buy": 922.0,
+      "quotedAt": "2026-12-08T09:51:00+08:00"
     },
     {
       "shop": "金球珠寶",
       "url": "https://www.kamkau.com/trad/home",
       "kind": "9999",
       "label": "9999金粒(克)",
-      "buy": 921.0,
-      "quotedAt": "2026-12-07T09:47:00+08:00"
+      "buy": 923.0,
+      "quotedAt": "2026-12-08T09:51:00+08:00"
     }
   ],
   "errors": {
